@@ -30,7 +30,7 @@ wvw is a somatic project. It is three things at once:
 The name is the premise, whispered into the machine:
 
 - **wide:** the body takes up more space than the strip between keyboard and screen. The figure travels across the whole desktop and sometimes grows far beyond its frame.
-- **vast:** the body knows far more than the gestures of work. wvw carries 15 movement vocabularies: rolling, falling, giving weight, being upside down, floating, shaking out, jittering.
+- **vast:** the body knows far more than the gestures of work. wvw carries 16 movement vocabularies: rolling, falling, giving weight, being upside down, floating, shaking out, jittering.
 - **wild:** the body does not ask permission. wvw arrives when it wants, moves in ways that are not useful, and leaves trails that fade.
 
 ## why this project?
@@ -95,7 +95,7 @@ It is also inspired by artists such as **sondra perry**, who think about compute
 - built with **Electron** for **mac + windows**
 - each arrival opens one transparent, click-through, always-on-top layer on the screen where your mouse is. It never takes focus, so you can keep working underneath it.
 - the layer is closed as soon as the body leaves. Between arrivals only a small timer runs.
-- the body is drawn live on a canvas: one skeleton, 15 procedural movement vocabularies, ten renderers.
+- the body is drawn live on a canvas: one skeleton, 16 procedural movement vocabularies, ten renderers.
 - nothing is sent anywhere. Settings are stored locally on your computer.
 
 ---
@@ -186,7 +186,7 @@ set WVW_DANCE_NOW=sumi && npm start   # windows cmd
 | file | what it does |
 |---|---|
 | `main.js` | the rhythm of interruptions, rest periods, ESC, tray menu, settings storage |
-| `src/engine/body.js` | the skeleton, 15 movement vocabularies, choreography, gravity, bursts |
+| `src/engine/body.js` | the skeleton, 16 movement vocabularies, choreography, gravity, bursts |
 | `src/engine/styles.js` | the ten ways of drawing that body |
 | `src/engine/stage.js` | runs bodies on a canvas (desktop overlay + previews in settings) |
 | `src/settings.*` | the settings window |
