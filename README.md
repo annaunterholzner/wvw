@@ -151,6 +151,24 @@ Download the latest version from the **[Releases](../../releases)** page.
 
 ---
 
+## exhibition mode: the desk
+
+For showing wvw in a space (an exhibition, a festival, a conference), wvw turns a computer into a desk for visitors.
+
+<p align="center"><img src="docs/desk.png" alt="the desk: a fullscreen page asking visitors to write one sentence about how their body feels, while a body falls across the screen" width="840"></p>
+
+- a fullscreen page asks visitors to **write one sentence about how their body feels right now**
+- a body arrives every **30–90 seconds** and dances for about half a minute; **esc** sends it away
+- visitors' sentences are kept on the computer and the newest appear on the page, a growing archive of bodies at screens
+- a QR code invites visitors to **take the ritual home**
+- no night rest, the screen stays awake, and visitors can't quit or close the desk
+
+**start:** settings → *§ 08 exhibition* → *start exhibition mode*, or the menu-bar figure → *start exhibition mode (the desk)*
+**exit:** **ctrl/cmd + alt + shift + E**, or the menu-bar figure → *exit exhibition mode*
+**the sentences:** menu-bar figure → *open the desk sentences* (a plain text file, one sentence per line with date and time)
+
+If the computer restarts, wvw returns to the desk by itself as long as exhibition mode was on (tick *start wvw when I log in*).
+
 ## for developers
 
 ```bash

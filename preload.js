@@ -10,4 +10,7 @@ contextBridge.exposeInMainWorld('wvw', {
   onStart: (cb) => ipcRenderer.on('wvw:start', (_e, cfg) => cb(cfg)),
   onStop: (cb) => ipcRenderer.on('wvw:stop', () => cb()),
   done: () => ipcRenderer.send('wvw:done'),
+  exhibition: (on) => ipcRenderer.invoke('wvw:exhibition', on),
+  deskRecent: () => ipcRenderer.invoke('wvw:desk-recent'),
+  deskKeep: (text) => ipcRenderer.invoke('wvw:desk-keep', text),
 });

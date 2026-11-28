@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+  <title>wvw — the desk</title>
+  <link rel="stylesheet" href="desk.css">
+</head>
+<body>
+  <header>
+    <div class="rule"></div>
+    <div class="row"><span><b>aru</b> wvw</span><span class="grey">a desktop ritual</span></div>
+  </header>
+
+  <main>
+    <section class="write">
+      <p class="label">the desk</p>
+      <h1>write one sentence about how your body feels right now.</h1>
+      <textarea id="text" rows="3" maxlength="400" spellcheck="false" autofocus placeholder="my shoulders are…"></textarea>
+      <div class="actions">
+        <button id="keep">keep it <span class="key">↵</span></button>
+        <span id="thanks" class="grey"></span>
+      </div>
+      <p class="hint grey">while you write, a body may arrive. press <b>esc</b> to send it away, or move with it.</p>
+    </section>
+
+    <aside>
+      <p class="label">other bodies at this desk</p>
+      <ol id="recent"></ol>
+    </aside>
+  </main>
+
+  <footer>
+    <img src="../assets/qr.svg" alt="QR code linking to github.com/annaunterholzner/wvw" class="qr">
+    <div>
+      <p class="take">take the ritual home.</p>
+      <p class="grey">wvw is free for mac + windows<br>github.com/annaunterholzner/wvw</p>
+    </div>
+  </footer>
+
+  <script src="desk.js"></script>
+</body>
+</html>

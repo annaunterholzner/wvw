@@ -1,0 +1,33 @@
+:root { --paper: #f9f9f5; --ink: #0b0b0b; --grey: #8a8a85; --line: #d8d8d2; --lime: #d7ff3a; --mono: "Courier New", Courier, ui-monospace, monospace; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font: 18px/1.5 var(--mono); -webkit-font-smoothing: antialiased; overflow: hidden; }
+body { display: flex; flex-direction: column; padding: 4vh 6vw 4vh; cursor: default; user-select: none; }
+.grey { color: var(--grey); }
+.rule { height: 3px; background: var(--ink); }
+header .row { display: flex; justify-content: space-between; padding-top: 12px; font-size: 16px; }
+header b { font-size: 20px; margin-right: 8px; }
+
+main { flex: 1; display: grid; grid-template-columns: 1.6fr 1fr; gap: 6vw; align-items: center; min-height: 0; }
+.label { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--grey); margin: 0 0 14px; }
+h1 { font-size: clamp(28px, 3.4vw, 54px); line-height: 1.12; margin: 0 0 4vh; letter-spacing: -0.01em; }
+textarea { width: 100%; font: bold clamp(20px, 2vw, 30px)/1.4 var(--mono); color: var(--ink); background: #fff; border: 2px solid var(--ink); padding: 18px 20px; resize: none; outline: none; user-select: text; }
+textarea:focus { box-shadow: 0 0 0 6px var(--lime); }
+textarea::placeholder { color: #c4c4be; }
+.actions { display: flex; align-items: center; gap: 22px; margin-top: 18px; min-height: 52px; }
+button { font: bold 20px var(--mono); background: var(--lime); color: var(--ink); border: 2px solid var(--ink); padding: 10px 22px; cursor: pointer; }
+button:active { transform: translateY(2px); }
+.key { font-weight: normal; margin-left: 6px; }
+.hint { margin-top: 3vh; font-size: 16px; max-width: 46ch; }
+
+aside { align-self: stretch; display: flex; flex-direction: column; justify-content: center; border-left: 1px solid var(--line); padding-left: 3vw; min-height: 0; }
+ol { list-style: none; margin: 0; padding: 0; overflow: hidden; }
+ol li { font-size: clamp(15px, 1.2vw, 19px); padding: 12px 0; border-bottom: 1px solid var(--line); color: #4a4a46; }
+ol li:first-child { color: var(--ink); }
+ol li.new { animation: arrive 1.2s ease-out; }
+@keyframes arrive { from { background: var(--lime); } to { background: transparent; } }
+ol li.empty { color: var(--grey); border: 0; }
+
+footer { display: flex; align-items: center; gap: 24px; padding-top: 2vh; border-top: 1px solid var(--line); }
+.qr { width: clamp(84px, 8vw, 128px); height: auto; background: #fff; padding: 8px; }
+.take { font-weight: bold; font-size: clamp(20px, 1.8vw, 28px); margin: 0 0 4px; }
+footer p { margin: 0; }

@@ -119,6 +119,7 @@
   bindCheck('#bursts', () => S.bursts, (v) => ({ bursts: v }));
   bindCheck('#chorus', () => S.chorus, (v) => ({ chorus: v }));
   bindCheck('#login', () => S.openAtLogin, (v) => ({ openAtLogin: v }));
+  $('#exhStart').addEventListener('click', () => window.wvw.exhibition(true));
   bindCheck('#restOn', () => S.rest.enabled, (v) => ({ rest: { enabled: v } }));
 
   // ---------- rest ----------
